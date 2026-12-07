@@ -1,0 +1,9 @@
+name: PLocator
+version: '1.0'
+main: me.plocator.PLocator
+api-version: '26.3'
+description: Lets selected players turn a compass into a player-tracker, lodestone-style.
+commands:
+  plocator:
+    description: Manage player-locator access and tracking.
+    usage: /plocator select <player> | remove <player> | list | locate <player> true/false
